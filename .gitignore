@@ -1,0 +1,32 @@
+# Model weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# SentencePiece models (большие, генерируются скриптами)
+mt5ab/data/ab_sp.model
+
+# Stage checkpoints
+mt5ab/weights/
+mt5ab/submit/weights/
+
+# eval models (скачиваются отдельно)
+eval/models/
+
+# gemma weights
+gemma-4-ab/weights/
+gemma-4-baseline/weights/
+
+# Outputs
+out/
+*.output.json
+compare_ab_results.json
+nllb_results.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+cs_dl/
