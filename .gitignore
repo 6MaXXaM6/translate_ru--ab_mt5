@@ -19,6 +19,12 @@ eval/models/
 gemma-4-ab/weights/
 gemma-4-baseline/weights/
 
+# Generated data (regenerate via 00_prepare_data.py)
+mt5ab/data/mono_sample.txt
+mt5ab/data/parallel_train.tsv
+mt5ab/data/parallel_val.tsv
+mt5ab/data/sp_corpus.txt
+
 # Outputs
 out/
 *.output.json
