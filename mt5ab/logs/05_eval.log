@@ -1,0 +1,25 @@
+Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights:  76%|███████▌  | 215/282 [00:00<00:00, 2144.54it/s]Loading weights: 100%|██████████| 282/282 [00:00<00:00, 2627.75it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+examples: 1000
+mean sentence BLEU: 24.63
+corpus BLEU:        22.70
+
+RU : «Я был раздавлен этой страшной новостью»,— делится Исанг
+REF: «Сара сгәы каҳаӡаны сыҟан» — иҳәоит иара
+HYP: «Сара ари ажәабжь бааԥс сарааԥсеит»,— иҳәоит Исен
+BLEU: 10.6
+
+RU : Как вернется Иисус, если учесть то, как он ушел
+REF: Дышԥахынҳәуеи Иисус дышцаз ҳхаҿы иааҳгозар
+HYP: Дышԥахынҳәуеи Иисус, иара дшдәылҵыз дазхәыцуазар
+BLEU: 16.2
+
+RU : Филиппины
+REF: Филиппинқәа
+HYP: Филиппқәа
+BLEU: 0.0
+
+RU : Мы уверены, что да
+REF: Ҳара агәра ганы ҳаҟоуп ааи шакәу
+HYP: Ааи, ҳара агәра ганы ҳаҟоуп
+BLEU: 30.2
