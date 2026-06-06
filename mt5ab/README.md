@@ -26,20 +26,7 @@
 - Эмбеддинг нового токена = среднее эмбеддингов его разбора оригинальным
   токенайзером mT5 (абхазские спец-буквы попадают через byte-fallback).
 
-## Запуск
+## данные
 
-```bash
-bash run_all.sh        # всё подряд: данные → SP → словарь → претрейн → finetune → BLEU
-```
-Можно прерывать и запускать заново — готовые этапы пропускаются, обучение
-продолжается с чекпоинта. Бюджет по умолчанию ~10–14 ч на RTX 4060 8GB
-(претрейн 25k шагов, finetune 5 эпох). Гиперпараметры — вверху `run_all.sh`.
-
-## Сабмишн
-
-```bash
-bash 06_package.sh           # соберёт submission_mt5.zip из weights/stage2_final
-```
-Внутри: `Dockerfile`, `solution.py`, `weights/`. Версии пакетов в Dockerfile
-зафиксированы как при обучении (`transformers==5.9.0`, `sentencepiece`), иначе
-backward-compat логика mT5 может отработать иначе.
+- [корпус](https://disk.yandex.ru/d/2NqWWLCwTpFl1w)
+- [текст](https://disk.yandex.ru/d/kA5prRXUDpf6fg)
